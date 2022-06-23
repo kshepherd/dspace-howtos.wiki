@@ -1,1 +1,1 @@
-Welcome to the dspace-howtos wiki!
+This wiki has random HOWTOs, tips, recipes, guides and notes related to DSpace and DSpace-CRIS.
